@@ -112,7 +112,7 @@ def pantalla_inicio():
     print("3. Si aciertas, ganas puntos.")
     print("4. Si fallas, pierdes una vida.")
     print("5. La última palabra vale doble.\n")
-
+    print("🚀 ¡Bienvenido al nuevo reto de pronunciación!")
 
 def seleccionar_dificultad():
     print("🎯 Elige dificultad:")
